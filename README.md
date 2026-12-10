@@ -48,13 +48,13 @@ keeps DTR low, refuses changes to menu 05-06 (CAT RATE) and the 17-01 reset.
 
 ## Install
 
-Files in [`bin/`](bin):
+Files in [`bin/`](bin) - also available on the [IU1OLR web flasher](https://paoloiu1olr.github.io/iu1olr-firmware/) (install from the browser or download for M5Launcher):
 
 | File | Use |
 |---|---|
 | `891Adv_v0.2.bin` | app only - install with **M5Launcher** from the SD card |
 | `891Adv_v0.2_merged.bin` | full image - write at address **0x0** (web flasher / esptool) |
-| `891Adv_USBTest_v0.1.bin` / `_merged.bin` | USB link test: shows VID:PID, `ID;` answer and frequency |
+| `usb-test/891Adv_USBTest_v0.1.bin` / `_merged.bin` | USB link test: shows VID:PID, `ID;` answer and frequency |
 
 **Note:** while 891Adv runs, the Cardputer USB-C works as USB **host**. To flash from a PC,
 hold **G0** while plugging the cable in (download mode). Installing from SD with M5Launcher
