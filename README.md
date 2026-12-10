@@ -8,7 +8,7 @@ instead of the small display and the MULTI knob.
 
 by **IU1OLR** - YouTube [@iu1olr](https://youtube.com/@iu1olr)
 
-> Status: **v0.2 under test** (USB link confirmed on a real FT-891 with the v0.1 test firmware).
+> Status: **v0.2 working** - tested on a real FT-891 (USB CAT link, web control and menu).
 
 ## Features (v0.2)
 
