@@ -10,6 +10,14 @@ by **IU1OLR** - YouTube [@iu1olr](https://youtube.com/@iu1olr)
 
 > Status: **v0.3** - Italian / English. v0.2 tested and working on a real FT-891 (USB CAT link, web control and menu).
 
+## Screenshots
+
+Tested on a real FT-891 (photos from the first tests, v0.1 / v0.2):
+
+| Web page: bands and modes | Web page: radio menu | Cardputer: USB CAT test |
+|---|---|---|
+| <img src="docs/web_bands_modes.png" width="260"> | <img src="docs/web_radio_menu.png" width="260"> | <img src="docs/cardputer_usb_test.jpg" width="260"> |
+
 ## Features (v0.3)
 
 **Web page** (no internet needed, works on the Cardputer's own WiFi):
