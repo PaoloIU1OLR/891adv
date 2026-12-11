@@ -8,7 +8,7 @@ instead of the small display and the MULTI knob.
 
 by **IU1OLR** - YouTube [@iu1olr](https://youtube.com/@iu1olr)
 
-> Status: **v0.3** - Italian / English. v0.2 tested and working on a real FT-891 (USB CAT link, web control and menu).
+> Status: **v0.4** - quick memories and Auto Information. v0.2 tested and working on a real FT-891 (USB CAT link, web control and menu).
 
 ## Screenshots
 
@@ -18,11 +18,12 @@ Tested on a real FT-891 (photos from the first tests, v0.1 / v0.2):
 |---|---|---|
 | <img src="docs/web_bands_modes.png" width="260"> | <img src="docs/web_radio_menu.png" width="260"> | <img src="docs/cardputer_usb_test.jpg" width="260"> |
 
-## Features (v0.3)
+## Features (v0.4)
 
 **Web page** (no internet needed, works on the Cardputer's own WiFi):
 - Large frequency display: tune with mouse wheel, drag up/down, step buttons or direct entry
 - VFO A/B: A→B, B→A, swap, dial lock
+- **6 quick memories**: custom buttons with name, frequency, mode and optional power (empty = keep the radio setting), saved on the Cardputer
 - Band and mode buttons (LSB, USB, CW-U/L, AM, AM-N, FM, FM-N, DATA, RTTY)
 - Meters: S-meter in RX, PO / SWR / ALC in TX
 - Levels: power, AF, RF gain, squelch, mic gain
@@ -31,7 +32,8 @@ Tested on a real FT-891 (photos from the first tests, v0.1 / v0.2):
 - **Full menu (EX command)**: 16 groups, every item with its radio name, description and
   readable values; values are read from the radio and written immediately
 - **Profiles**: save the whole menu to a `.json` file (e.g. "POTA SSB", "FT8") and load it back
-- The radio menu, CAT console and WiFi setup are collapsible sections (closed by default)
+- Quick memories, radio menu, CAT console and WiFi setup are collapsible sections
+- **Auto Information** (AI1): changes made on the radio front panel show up immediately
 - CAT console and WiFi setup (join your home network, `891adv.local`)
 - **Italian / English**: IT/EN button in the page, same language as the Cardputer
 
@@ -62,9 +64,9 @@ Files in [`bin/`](bin) - also available on the [IU1OLR web flasher](https://paol
 
 | File | Use |
 |---|---|
-| `891Adv_v0.3.bin` | app only - install with **M5Launcher** from the SD card |
-| `891Adv_v0.3_merged.bin` | full image - write at address **0x0** (web flasher / esptool) |
-| `891Adv_v0.2*.bin` | previous version |
+| `891Adv_v0.4.bin` | app only - install with **M5Launcher** from the SD card |
+| `891Adv_v0.4_merged.bin` | full image - write at address **0x0** (web flasher / esptool) |
+| `891Adv_v0.3*.bin`, `891Adv_v0.2*.bin` | previous versions |
 | `usb-test/891Adv_USBTest_v0.1.bin` / `_merged.bin` | USB link test: shows VID:PID, `ID;` answer and frequency |
 
 **Note:** while 891Adv runs, the Cardputer USB-C works as USB **host**. To flash from a PC,
@@ -88,8 +90,8 @@ Arduino IDE 2.x, board **M5Cardputer** (M5Stack ESP32 core 3.3.x), library M5Car
 | USB CDC On Boot | Disabled |
 | USB Mode | USB-OTG (TinyUSB) |
 
-Sources: [`src/891Adv_v0.3`](src/891Adv_v0.3)
-(`891Adv_v0.3.ino`, `cat.h` USB host + Yaesu CAT, `ui.h` Cardputer screens, `web.h` web page and menu table).
+Sources: [`src/891Adv_v0.4`](src/891Adv_v0.4)
+(`891Adv_v0.4.ino`, `cat.h` USB host + Yaesu CAT, `ui.h` Cardputer screens, `web.h` web page and menu table).
 
 ## License
 
