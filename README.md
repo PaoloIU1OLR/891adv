@@ -1,5 +1,10 @@
 # 891Adv - Yaesu FT-891 web remote for M5Stack Cardputer ADV
 
+![YaesuAdv](docs/cover.jpg)
+
+> **891Adv continues as [YaesuAdv](https://github.com/PaoloIU1OLR/YaesuAdv)**: same web remote, now also for
+> FT-991/A, FTDX10, FTDX101 and FT-710 (beta), with automatic radio and baud-rate detection.
+
 **891Adv** turns an M5Stack **Cardputer ADV** into a pocket remote for the **Yaesu FT-891**.
 The Cardputer talks to the radio over a single USB cable (CAT) and serves a web page
 that you open on a smartphone, tablet or PC. From the page you control the main
